@@ -149,7 +149,7 @@ const quotes = [
       "quote": "Innovation Distinguishes Between A Leader And A Follower.",
       "author": "Steve Jobs"
     }
-] as const
+] 
 
 type QuoteType = typeof quotes[number]
 
